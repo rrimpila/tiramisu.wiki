@@ -1,5 +1,7 @@
 |Date|Hours|Member|Note|
 |---|---|---|---|
 |2023-01-24|2|Raine|Finished task #13|
-|2023-01-24|2|Minerva|Started working on issue #11|
+|2023-01-24|2|Minerva|Started working on issue #11, mostly just researching options on how to tackle the issue|
 |2023-01-26|2|Tiia|Studied the base code a little more in order to understand it better and added the user input program (issue #10)|
+|2023-01-26|4|Minerva|Kept working on issue #11, actually editing the code this time|
+|2023-01-27|3|Minerva|(Maybe) finished working on issue #11|
