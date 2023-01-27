@@ -5,3 +5,4 @@
 |2023-01-26|2|Tiia|Studied the base code a little more in order to understand it better and added the user input program (issue #10)|
 |2023-01-26|4|Minerva|Kept working on issue #11, actually editing the code this time|
 |2023-01-27|3|Minerva|(Maybe) finished working on issue #11|
+|2023-01-27|2|Tiia|Tested the code and fixed stuff regarding issue #10|
