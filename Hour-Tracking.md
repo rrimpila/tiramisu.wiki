@@ -6,3 +6,4 @@
 |2023-01-26|4|Minerva|Kept working on issue #11, actually editing the code this time|
 |2023-01-27|4|Minerva|(Maybe) finished working on issue #11|
 |2023-01-27|2|Tiia|Tested the code and fixed stuff regarding issue #10|
+|2023-01-29|1|Tiia|Did research on how to tackle issue #14|
