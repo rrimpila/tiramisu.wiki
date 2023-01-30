@@ -7,3 +7,4 @@
 |2023-01-27|4|Minerva|(Maybe) finished working on issue #11|
 |2023-01-27|2|Tiia|Tested the code and fixed stuff regarding issue #10|
 |2023-01-29|1|Tiia|Did research/tried to understand the best way to tackle issue #14|
+|2023-01-30|4|Tiia|Worked on showing the results neatly (issue #14) and simplifying the error handling|
