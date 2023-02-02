@@ -10,3 +10,4 @@
 |2023-01-30|4|Tiia|Worked on showing the results neatly (issue #14) and simplifying the error handling|
 |2023-01-30|2|Minerva|Worked more on issue #11|
 |2023-01-30|3|Raine|Reviewed, Fixed error handling on more complex queries (#11) and token pattern for CountVectorizer (#12)|
+|2023-02-02|2|Tiia|Studied the code and the relevance ranking search method. Worked on #22 Combine Boolean search and relevance ranking|
