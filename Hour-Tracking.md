@@ -13,3 +13,4 @@
 |2023-02-02|2|Tiia|Studied the code and the relevance ranking search method. Worked on #22 Combine Boolean search and relevance ranking|
 |2023-02-03|2|Tiia|Tested the code and worked on issues #22 and #21|
 |2023-02-04|4|Tiia|Worked on some error handling for issue #21. Tried to find a way to handle issue #19 on multi-word phrases|
+|2023-02-06|1|Tiia|Made a couple improvements regarding issue #22|
