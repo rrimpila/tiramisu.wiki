@@ -17,3 +17,4 @@
 |2023-02-06|1|Tiia|Made a couple improvements regarding issue #22|
 |2023-02-06|7|Minerva|Worked on #17 and #18|
 |2023-02-06|5|Raine|Error fixing and multi-word searching (#19)|
+|2023-02-07|1|Raine|Enable ranking search for web (#23)|
