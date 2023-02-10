@@ -17,5 +17,7 @@
 |2023-02-06|1|Tiia|Made a couple improvements regarding issue #22|
 |2023-02-06|7|Minerva|Worked on #17 and #18|
 |2023-02-06|5|Raine|Error fixing and multi-word searching (#19)|
+|2023-02-08|2|Minerva|Research on #17 and #18 solutions|
 |2023-02-07|1|Raine|Enable ranking search for web (#24)|
 |2023-02-10|4|Tiia|Worked mostly on issue #23, making the search engine work and show results better in the terminal|
+|2023-02-10|3|Minerva|More research on #17 and #18 solutions...|
