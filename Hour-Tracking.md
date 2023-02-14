@@ -23,4 +23,6 @@
 |2023-02-10|3|Minerva|More research on #17 and #18 solutions...|
 |2023-02-12|7|Tiia|Did research and tried to learn how to modify and develop the webpage version of the search engine, and understand the connection between the python and html files. Worked on issues #24 and #25|
 |2023-02-12|3|Raine|Testing and working on #26|
+|2023-02-12|6|Minerva|Finished issues #17 and #18|
 |2023-02-13|4|Tiia|Worked mostly on issue #25, also fixed couple other things|
+|2023-02-13|1|Minerva|Bug fixes and improvements related to #17 and #18|
