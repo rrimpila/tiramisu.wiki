@@ -27,5 +27,5 @@
 |2023-02-13|4|Tiia|Worked mostly on issue #25, also fixed couple other things|
 |2023-02-13|1|Minerva|Bug fixes and improvements related to #17 and #18|
 |2023-02-14|6|Tiia|Worked mostly on researching and testing how to solve issue #40, also handled #38 and #35|
-|2023-02-14|2|Raine|Worked paging|
-|2023-02-14|1|Raine|Worked paging|
+|2023-02-14|2|Raine|Worked on paging|
+|2023-02-14|1|Raine|Worked on paging|
