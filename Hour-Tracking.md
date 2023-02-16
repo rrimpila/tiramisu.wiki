@@ -29,4 +29,4 @@
 |2023-02-14|6|Tiia|Worked mostly on researching and testing how to solve issue #40, also handled #38 and #35|
 |2023-02-14|2|Raine|Worked on paging|
 |2023-02-14|1|Raine|Worked on paging|
-|2023-02-16|3|Raine, Minerva & Tiia|Meeting on project planning (week 5 homework)|
+|2023-02-16|3|Raine, Minerva & Tiia|Meeting on project planning (week 5 homework, issue #27)|
