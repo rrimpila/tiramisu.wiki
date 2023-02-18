@@ -31,3 +31,4 @@
 |2023-02-14|1|Raine|Worked on paging|
 |2023-02-16|3|Raine, Minerva & Tiia|Meeting on project planning (week 5 homework, issue #27)|
 |2023-02-16|2|Raine|Fixing syntax error bug #31|
+|2023-02-18|4|Minerva|Started and finished #36 and #42|
