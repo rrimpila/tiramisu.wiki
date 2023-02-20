@@ -33,3 +33,4 @@
 |2023-02-16|2|Raine|Fixing syntax error bug #31|
 |2023-02-18|4|Minerva|Started and finished #36 and #42|
 |2023-02-19|4|Tiia|Worked on issue #44 named entity highlighting with spaCy|
+|2023-02-20|2|Tiia|Worked on making a faster working version of spaCy highlighting, issue #44|
