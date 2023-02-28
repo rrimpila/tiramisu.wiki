@@ -35,6 +35,8 @@
 |2023-02-19|4|Tiia|Worked on issue #44 named entity highlighting with spaCy|
 |2023-02-20|2|Tiia|Worked on making a faster working version of spaCy highlighting, issue #44|
 |2023-02-20|2|Minerva|Planned on how to approach #39|
+|2023-02-21|2|Raine|Working on plotting|
 |2023-02-24|4|Tiia|Worked on spaCy highlighting (issue #49) and did some testing to find possible unhandled errors/malfunctions|
 |2023-02-22|2|Minerva|worked on #39 and implemented an unofficial API|
 |2023-02-25|4|Minerva|produced a program for #39 that will later be turned into a function|
+|2023-02-26|2|Raine|Working on plotting|
