@@ -40,4 +40,5 @@
 |2023-02-22|2|Minerva|worked on #39 and implemented an unofficial API|
 |2023-02-25|4|Minerva|produced a program for #39 that will later be turned into a function|
 |2023-02-26|2|Raine|Working on plotting|
-|2023-02-28|6|Tiia|Worked on modifying the layout of the search engine and making spaCy highlighting work with only the entities chosen by the user (issues #55, #25 and #49)
+|2023-02-28|6|Tiia|Worked on modifying the layout of the search engine and making spaCy highlighting work with only the entities chosen by the user (issues #55, #25 and #49)|
+|2023-03-01|7|Tiia|Worked on data scraping: reading and parsing the data from Archive of Our Own, as well as on some problems with spaCy highlighting when used with our new data|
