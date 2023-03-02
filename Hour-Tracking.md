@@ -42,4 +42,4 @@
 |2023-02-26|2|Raine|Working on plotting|
 |2023-02-28|6|Tiia|Worked on modifying the layout of the search engine and making spaCy highlighting work with only the entities chosen by the user (issues #55, #25 and #49)|
 |2023-03-01|8|Tiia|Worked on data scraping: reading and parsing the data from Archive of Our Own (issue #46), as well as on modifying spaCy highlighting to be used with our new data (issue #60)|
-|2023-03-02|1|Tiia|Improved README.md, issue #34|
+|2023-03-02|3|Tiia|Improved README.md (issue #34) and also worked on spacy highlighting and handling the fanfic dataset (issues #46 and #60)|
