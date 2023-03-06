@@ -46,3 +46,4 @@
 |2023-03-02|8|Tiia|Improved README.md (issue #34) and worked on spacy highlighting and handling the fanfic dataset reading and parsing (issues #60 and #46)|
 |2023-03-02|6|Raine|Working on scraping and plotting and layout|
 |2023-03-03|6|Tiia|Worked on website layout and solving how to handle issue #37|
+|2023-03-06|5|Tiia|Worked on issue #37|
