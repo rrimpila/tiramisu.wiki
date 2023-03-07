@@ -47,4 +47,4 @@
 |2023-03-02|6|Raine|Working on scraping and plotting and layout|
 |2023-03-03|6|Tiia|Worked on website layout and solving how to handle issue #37|
 |2023-03-06|7|Tiia|Worked on issue #37|
-|2023-03-07|1|Tiia|Worked on issue #37|
+|2023-03-07|3|Tiia|Worked on issue #37|
