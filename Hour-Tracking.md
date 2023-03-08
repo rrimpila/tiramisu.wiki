@@ -43,8 +43,13 @@
 |2023-02-28|6|Tiia|Worked on modifying the layout of the search engine and making spaCy highlighting work with only the entities chosen by the user (issues #55, #25 and #49)|
 |2023-03-01|8|Tiia|Worked on data scraping: reading and parsing the data from Archive of Our Own (issue #46), as well as on modifying spaCy highlighting to be used with our new data (issue #60)|
 |2023-03-01|3|Raine|Working on scraping|
+|2023-03-01|6|Minerva|Started researching on how to approach #47|
 |2023-03-02|8|Tiia|Improved README.md (issue #34) and worked on spacy highlighting and handling the fanfic dataset reading and parsing (issues #60 and #46)|
 |2023-03-02|6|Raine|Working on scraping and plotting and layout|
 |2023-03-03|6|Tiia|Worked on website layout and solving how to handle issue #37|
+|2023-03-03|4|Minerva|Worked on #47 (research on match metadata retreival)|
 |2023-03-06|7|Tiia|Worked on issue #37|
+|2023-03-06|6|Minerva|Fixed bugs related to #17 and tested different match metadata retreival on local dummy code|
 |2023-03-07|3|Tiia|Worked on issue #37|
+|2023-03-07|8|Minerva|Continued working on dummy code for #47 match metadata retreival|
+|2023-03-08|3|Minerva|Polished match metadata retreival code and added it to search_server|
