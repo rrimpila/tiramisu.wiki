@@ -53,3 +53,4 @@
 |2023-03-07|3|Tiia|Worked on issue #37|
 |2023-03-07|8|Minerva|Continued working on dummy code for #47 match metadata retreival|
 |2023-03-08|3|Minerva|Polished match metadata retreival code and added it to search_server|
+|2023-03-09|2|Tiia|Worked on issues #61 and #52|
