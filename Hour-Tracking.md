@@ -52,5 +52,8 @@
 |2023-03-06|6|Minerva|Fixed bugs related to #17 and tested different match metadata retreival on local dummy code|
 |2023-03-07|3|Tiia|Worked on issue #37|
 |2023-03-07|8|Minerva|Continued working on dummy code for #47 match metadata retreival|
-|2023-03-08|3|Minerva|Polished match metadata retreival code and added it to search_server|
+|2023-03-08|3|Minerva|#47 Polished match metadata retreival code and added it to search_server|
 |2023-03-09|2|Tiia|Worked on issues #61 and #52|
+|2023-03-09|4|Minerva|Worked on #47 still changing the metadata retreival and storage for graph|
+|2023-03-10|10|Minerva|Finalizing metadata retreival for #47 and initiated graph making|
+|2023-03-11|3|Minerva|Worked on #56 and #48, did minimal changes to graph legend in #47. Tried figuring out how to make graph markers bigger without affecting the values shown in the legend but there might not be enough time for that|
