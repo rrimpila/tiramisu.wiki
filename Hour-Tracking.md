@@ -50,6 +50,7 @@
 |2023-03-03|4|Minerva|Worked on #47 (research on match metadata retreival)|
 |2023-03-06|7|Tiia|Worked on issue #37|
 |2023-03-06|6|Minerva|Fixed bugs related to #17 and tested different match metadata retreival on local dummy code|
+|2023-03-06|2|Raine|Bugfixing for #52|
 |2023-03-07|3|Tiia|Worked on issue #37|
 |2023-03-07|8|Minerva|Continued working on dummy code for #47 match metadata retreival|
 |2023-03-08|3|Minerva|#47 Polished match metadata retreival code and added it to search_server|
