@@ -61,3 +61,4 @@
 |2023-03-10|10|Minerva|Finalizing metadata retreival for #47 and initiated graph making|
 |2023-03-10|2|Raine|Slight fixes to graph size and calculation #47|
 |2023-03-11|3|Minerva|Worked on #56 and #48, did minimal changes to graph legend in #47. Tried figuring out how to make graph markers bigger without affecting the values shown in the legend but there might not be enough time for that|
+|2023-03-12|1|Raine|Testing and revising documentation|
